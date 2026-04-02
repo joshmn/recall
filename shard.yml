@@ -1,0 +1,21 @@
+name: recall
+version: 0.1.0
+
+authors:
+  - Josh <git@josh.mn>
+
+targets:
+  recall:
+    main: src/recall.cr
+
+dependencies:
+  db:
+    github: crystal-lang/crystal-db
+    version: "~> 0.13"
+  sqlite3:
+    github: crystal-lang/crystal-sqlite3
+    version: "~> 0.21"
+
+crystal: ">= 1.19.1"
+
+license: MIT
